@@ -35,26 +35,26 @@ export default function Features() {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-background via-background to-foreground/5">
+    <div className="min-h-screen bg-gradient-to-br from-white via-white to-blue-50">
       {/* Navigation */}
-      <nav className="border-b border-foreground/10 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 sticky top-0 z-50">
+      <nav className="border-b-4 border-blue-600 bg-white/98 backdrop-blur shadow-sm sticky top-0 z-50">
         <div className="mx-auto max-w-6xl px-6 py-4 flex items-center justify-between">
-          <Link href="/" className="text-2xl font-bold hover:opacity-80 transition">
-            Claude Studio
+          <Link href="/" className="text-2xl font-bold text-blue-700 hover:text-orange-500 transition">
+            ✡ סטודיו קלוד
           </Link>
-          <div className="flex gap-6">
-            <Link href="/" className="text-sm font-medium hover:text-foreground/80 transition">Home</Link>
-            <Link href="/about" className="text-sm font-medium hover:text-foreground/80 transition">About</Link>
-            <Link href="/contact" className="text-sm font-medium hover:text-foreground/80 transition">Contact</Link>
+          <div className="flex gap-8">
+            <Link href="/" className="text-sm font-medium text-blue-700 hover:text-orange-500 transition">דף הבית</Link>
+            <Link href="/about" className="text-sm font-medium text-blue-700 hover:text-orange-500 transition">אודות</Link>
+            <Link href="/contact" className="text-sm font-medium text-blue-700 hover:text-orange-500 transition">יצירת קשר</Link>
           </div>
         </div>
       </nav>
 
       {/* Header */}
       <section className="mx-auto max-w-6xl px-6 py-20">
-        <h1 className="text-5xl md:text-6xl font-bold mb-6">Our Features</h1>
-        <p className="text-lg text-foreground/70 max-w-2xl">
-          Everything you need to build modern web applications with best practices built in.
+        <h1 className="text-5xl md:text-6xl font-bold mb-6 text-blue-700">התכונות שלנו</h1>
+        <p className="text-lg text-blue-600 max-w-2xl font-medium">
+          כל מה שאתה צריך לבנות יישומי אינטרנט מודרניים | Everything you need to build modern web applications
         </p>
       </section>
 
@@ -64,11 +64,11 @@ export default function Features() {
           {features.map((feature) => (
             <div
               key={feature.title}
-              className="p-6 rounded-lg border border-foreground/10 hover:border-foreground/20 hover:bg-foreground/5 transition"
+              className="p-6 rounded-lg border-2 border-blue-200 hover:border-blue-600 hover:bg-blue-50 transition shadow-sm hover:shadow-md"
             >
               <div className="text-4xl mb-4">{feature.icon}</div>
-              <h3 className="text-xl font-semibold mb-2">{feature.title}</h3>
-              <p className="text-foreground/70">{feature.description}</p>
+              <h3 className="text-xl font-semibold mb-2 text-blue-700">{feature.title}</h3>
+              <p className="text-blue-600">{feature.description}</p>
             </div>
           ))}
         </div>
@@ -76,16 +76,16 @@ export default function Features() {
 
       {/* CTA Section */}
       <section className="mx-auto max-w-6xl px-6 pb-20">
-        <div className="rounded-lg border border-foreground/10 bg-foreground/5 p-12 text-center">
-          <h2 className="text-3xl font-bold mb-4">Ready to get started?</h2>
-          <p className="text-foreground/70 mb-6 max-w-2xl mx-auto">
-            Check out the documentation and start building amazing things today.
+        <div className="rounded-lg border-2 border-orange-300 bg-orange-50 p-12 text-center">
+          <h2 className="text-3xl font-bold mb-4 text-blue-700">מוכנים להתחיל?</h2>
+          <p className="text-blue-600 mb-6 max-w-2xl mx-auto font-medium">
+            בדוק את התיעוד והתחל לבנות דברים מדהימים כיום | Check out the documentation and start building
           </p>
           <Link
             href="/contact"
-            className="inline-block px-8 py-3 bg-foreground text-background font-medium rounded-lg hover:bg-foreground/90 transition"
+            className="inline-block px-8 py-3 bg-blue-700 text-white font-medium rounded-lg hover:bg-blue-800 transition shadow-md"
           >
-            Get Started
+            צור קשר
           </Link>
         </div>
       </section>

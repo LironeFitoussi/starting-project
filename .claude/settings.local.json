@@ -23,7 +23,9 @@
       "mcp__plugin_playwright_playwright__browser_tabs",
       "mcp__plugin_playwright_playwright__browser_close",
       "Bash(bun run:*)",
-      "Bash(cd C:\\\\Developer\\\\learn-claude-code\\\\Section 1\\\\starting-project:*)"
+      "Bash(cd C:\\\\Developer\\\\learn-claude-code\\\\Section 1\\\\starting-project:*)",
+      "Bash(cd:*)",
+      "Bash(find:*)"
     ]
   },
   "sandbox": {
